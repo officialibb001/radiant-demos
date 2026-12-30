@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "RadiantDemosa103",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
